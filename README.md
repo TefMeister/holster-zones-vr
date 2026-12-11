@@ -29,6 +29,14 @@ Or build it yourself: `build.bat` (only the C# compiler that ships with Windows)
 A **Holster Zones** icon appears on the desktop; no administrator rights are needed. The game half (the holster script that
 reads the window's file and draws the sphere) is part of Visceral RE8 itself; without it the window opens but has nothing to move.
 
+## "Unknown Publisher"
+
+Holster Zones is not signed with a paid certificate, so Windows may call it "Unknown Publisher", and PowerShell may ask before it runs `install.ps1` from a downloaded zip. That is expected for a small free tool and it is safe to go on: choose **Run** (or right-click the zip, **Properties**, tick **Unblock**, then unzip again).
+
+## Taking it off
+
+Close it, then delete the folder `%LOCALAPPDATA%\Programs\HolsterZones`, the **Holster Zones** icon on the desktop, and its settings folder `%APPDATA%\HolsterZonesVR`. The holster spots you saved sit in each game's own folder (under `reframework\data`) and belong to that game's mod: leave them, unless you are taking the mod off too.
+
 ## How it talks to the game
 
 Three small files in the game's `reframework\data\visceral_re8\` folder: `holster_zones.json` (written here: SITTING and each
