@@ -18,10 +18,12 @@ The controller, through Window View (the same as Hand Poser since 2026-11-24): *
 
 ## Get it
 
-**Download:** [HolsterZones-v1.3.zip](https://github.com/TefMeister/holster-zones-vr/releases/download/v1.3/HolsterZones-v1.3.zip)
-(v1.3, 2026-11-18; check it against `SHA256SUMS.txt` on the [release page](https://github.com/TefMeister/holster-zones-vr/releases/tag/v1.3)).
+**Download:** [HolsterZones-v1.4.zip](https://github.com/TefMeister/holster-zones-vr/releases/download/v1.4/HolsterZones-v1.4.zip)
+(v1.4, 2026-12-14; check it against `SHA256SUMS.txt` on the [release page](https://github.com/TefMeister/holster-zones-vr/releases/tag/v1.4)).
 Unzip, right-click `install.ps1`, choose **Run with PowerShell**; no administrator rights needed. Tested: the built-in
-self-test, 13 checks, all pass (2026-11-18); the ammo pouch's size slider (new in v1.3) has not been used in a headset yet.
+self-test, 13 checks, all pass (2026-11-18, again 2026-12-14 for v1.4), and the controller test against a pretend game
+and pretend controllers passes (2026-12-14); v1.4's controller layout and the ammo pouch's size slider (v1.3) have not
+been used in a headset yet.
 Lanes can install it for you too.
 
 Or build it yourself: `build.bat` (only the C# compiler that ships with Windows), then
