@@ -45,6 +45,23 @@ Three small files in the game's `reframework\data\visceral_re8\` folder: `holste
 spot's move and size, in metres), `holster_zones_open.json` (written here: the open row), `holster_zones_state.json` (written
 by the game four times a second: how far the hands are from each spot). Details at the top of `app/HolsterFile.cs`.
 
+## Virus scanners may flag this download
+
+We asked about 74 virus scanners about this download (version v1.4, asked 2026-12-26). Most find nothing, and neither does Windows' own scanner. These flag it as possibly not safe:
+
+- `HolsterZones-v1.4.zip`: Bkav: W32.Malware.EF3FAF2D; Kingsoft: malware.kb.c.945; Malwarebytes: MachineLearning/Anomalous.96%; Sophos: ML/PE-A
+
+Every label above is a general one, a guess from the file's shape, not the name of one particular known virus. Small, new programs without a paid maker's certificate get such labels, and so do tools that reach into a running game. We do not pay for a certificate, so this will likely stay.
+
+What you can do:
+
+- Read the source in this repository; the download is built from it.
+- Ask the scanners yourself: look the file's fingerprint (SHA-256) up at virustotal.com.
+- A newer version is a new file and can get other answers than the ones above.
+- If your own virus scanner stops it, do not switch the scanner off for us. Open an issue here instead.
+
+Fingerprint of `HolsterZones-v1.4.zip`: `782f2dc48efd1c8f2cb7fa0d5cc4b18db6465d10b17e63045156a6f047c8b383`
+
 ## Credits
 
 The knife, medicine and ammo holsters are Andyalpa's, from the RE8 VR work this mod builds on; the quick-slot spots are
